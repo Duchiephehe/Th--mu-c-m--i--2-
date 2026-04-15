@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 24px;
+      align-items: center;
+      padding: 32px;
+    }
+    .hero img {
+      width: 100%;
+      border-radius: 16px;
+      object-fit: cover;
+      min-height: 280px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 2.4rem;
+      color: #1f2937;
+    }
+    .hero p {
+      line-height: 1.75;
+      margin: 0 0 8px;
+      color: #4b5563;
+    }
+    .details {
+      padding: 0 32px 32px;
+      display: grid;
+      gap: 20px;
+    }
+    .details h2 {
+      margin: 0;
+      color: #111827;
+      font-size: 1.4rem;
+    }
+    .info-list {
+      display: grid;
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+    }
+    .info-table th,
+    .info-table td {
+      text-align: left;
+      padding: 14px 16px;
+      border: 1px solid #e5e7eb;
+    }
+    .info-table th {
+      width: 160px;
+      background: #f8fafc;
+      font-weight: 600;
+      color: #111827;
+    }
+    .info-table td {
+      background: #ffffff;
+      color: #374151;
+    }
+    .info-list li {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: #374151;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skill {
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.95rem;
+      .skill:hover {
+       background: #0369a1;
+       color: #fff;
+       transform: translateY(-2px);
+      }
+    }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero img { min-height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div>
+        <img src="hip1.jpg" alt="Ảnh cá nhân">
+      </div>
+      <div>
+        <h1>Xin chào! Tôi là Bùi Đức Hiệp</h1>
+        <p>Tôi là một lập trình viên đam mê công nghệ web và thiết kế trải nghiệm người dùng. Tôi thích giải quyết vấn đề bằng mã nguồn sạch và tạo ra sản phẩm hữu ích.</p>
+        <p>Tôi tin rằng sự học hỏi liên tục và làm việc chăm chỉ chính là chìa khóa để tiến bộ nhanh.</p>
+      </div>
+    </section>
+    <section class="details">
+      <div>
+        <h2>Thông tin cá nhân</h2>
+        <table class="info-table">
+          <tr><th>Họ và tên</th><td>Bùi Đức Hiệp</td></tr>
+          <tr><th>Vị trí</th><td>Front-end Developer / Web Developer</td></tr>
+          <tr><th>Địa điểm</th><td>Hà Nội, Việt Nam</td></tr>
+          <tr><th>Email</th><td><a href="mailto:hieptop12@gmail.com" style="color: #0369a1; text-decoration: none; font-weight: 500;">
+      hieptop12@gmail.com
+    </a>
+  </td>
+</tr>
+<tr>
+    <th>GitHub</th>
+    <td>
+      <a href="https://github.com/Duchiephehe" target="_blank" style="color: #0369a1; text-decoration: none; font-weight: 500;">
+        github.com/Duchiephehe
+      </a>
+    </td>
+  </tr>
+</table>
+        </table>
+      </div>
+      <div>
+        <h2>Kỹ năng chính</h2>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Node.js</span>
+          <span class="skill">Git</span>
+        </div>
+      </div>
+      <div>
+        <h2>Giới thiệu ngắn</h2>
+        <p>Tôi đã làm việc trên nhiều dự án website cá nhân, landing page và ứng dụng web. Tôi chú trọng vào hiệu năng, tính khả dụng và giao diện thân thiện với người dùng.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
+<!---->
